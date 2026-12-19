@@ -1,216 +1,146 @@
-<!DOCTYPE html><html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>スペルカードスキルリスト ― 千幻抄第二版</title><link rel="stylesheet" href="style.css"><style>.skill-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start}.skill-grid .skill{margin:0;min-width:0;overflow-wrap:anywhere}.skill.special{border-left-color:#b58a49}.skill .meta{margin:4px 0}.skill h3{font-size:19px}.skill .effect{border-top:1px solid #d5dfdc;padding-top:8px;margin-top:8px}.cost-total{font-size:.85rem;color:#526968}.quick-links a{display:inline-block;margin:2px 10px 2px 0}.skill-grid .skill:target{outline:2px solid #537d79;scroll-margin-top:16px}@media(max-width:700px){.skill-grid{grid-template-columns:1fr}}@media print{.skill-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.skill{break-inside:avoid}.quick-links{display:none}}</style></head><body><header><a href="index.html">千幻抄第二版</a><small>東方Project 二次創作TRPG</small></header><div class="layout"><nav aria-label="ページ内目次"><a href="index.html">トップページ</a><a href="spellcard.html">スペルカードルール</a><a href="spellcard-skill-list.html" aria-current="page">スペルカードスキルリスト</a><a href="#reading">データの読み方</a><a href="#quick">スキル一覧</a><a href="#card-skills">カードスキル</a><a href="#card-special">カードスキル（必殺技型）</a><a href="#action-skills">アクションスキル</a><a href="#action-special">アクションスキル（必殺技型）</a><a href="#reference">関連ルール</a></nav><main><p class="meta">戦闘データ ／ 千幻抄2.0</p><h1>スペルカードスキルリスト</h1><p>本章では、スペルカードの性能を強化し、戦闘中の行動をカスタマイズするためのスペルカードスキルを掲載します。取得に先立ち、<a href="combat-data.html">戦闘データルール</a>および<a href="spellcard.html">スペルカードルール</a>を参照してください。</p>
-<section id="reading"><h2>1. データの読み方</h2><p>各スペルカードについて、保有SCPを上限としてスキルを取得します。SCPはカードごとに独立して管理します。</p><div class="tablewrap"><table><thead><tr><th>項目</th><th>説明</th></tr></thead><tbody><tr><td>名称</td><td>スキルの名称です。</td></tr><tr><td>分類</td><td>カードスキルはそのカードの使用時に有効となります。アクションスキルは取得時に指定した個別のアクションに適用します。</td></tr><tr><td>取得対象</td><td>アクションスキルを設定できるアクションの種類です。弾幕は通常弾幕・持続弾幕、ショットは通常ショット・サブショット、ホーミングはホーミング・サブホーミングを指します。他者バフは攻撃判定強化・防御判定強化・弾幕攻撃強化です。</td></tr><tr><td>SCP</td><td>取得に必要なスペルカードポイントです。斜線で区切った数値は各レベルへの取得コストを表します。</td></tr><tr><td>最大Lv</td><td>取得可能なレベルの上限です。原文に上限の指定がある場合に表示します。</td></tr><tr><td>効果</td><td>取得または使用によって生じるルール上の効果です。</td></tr></tbody></table></div><h3>取得コスト</h3><p>「レベルごとに5」と記載されたスキルをLv3まで取得するには15点が必要です。「8/12/16/20/24」と記載されたスキルでは、Lv3までの取得に8＋12＋16＝36点が必要です。</p><div class="tablewrap"><table><thead><tr><th>例</th><th>Lv1</th><th>Lv2まで</th><th>Lv3まで</th></tr></thead><tbody><tr><td>HP強化</td><td>5</td><td>10</td><td>15</td></tr><tr><td>防御強化</td><td>8</td><td>20</td><td>36</td></tr></tbody></table></div><h3>必殺技型スキル</h3><p>必殺技型スキルは、1セッションにつき取得レベルに等しい回数まで使用できます。異なる必殺技型スキルは、重複不可と明記されていない限り、同時に適用できます。攻撃回数増加を取得したアクションでは、使用回数は攻撃1回ごとに数えます。</p><h3>補正の適用</h3><p>比率による補正は補正後能力に適用します。アクションスキルと必殺技型スキルによる比率補正は加算し、端数を切り上げます。その後、戦闘中のアクションによるバフを適用します。</p><div class="flow"><div>補正後能力<br>攻撃力14</div><div>威力強化Lv1・強化攻撃<br>＋10%＋50%</div><div>14×1.6＝22.4<br>切り上げて23</div></div><p>詳細は<a href="spellcard.html#skills">スペルカードスキルの共通ルール</a>を参照してください。</p></section>
-<section id="quick"><h2>2. スキル一覧</h2><p>名称を選択すると詳細データに移動します。</p><div class="toc quick-links">
-<h3>カードスキル（11種類）</h3><a href="#hp-up">HP強化</a><a href="#defense-up">防御強化</a><a href="#spirit-up">霊撃力強化</a><a href="#danmaku-reading">弾幕見切り</a><a href="#minor-extra">マイナーアクション追加</a><a href="#sub-extra">サブアクション追加</a><a href="#main-extra">メインアクション追加</a><a href="#interval-down">インターバル減少</a><a href="#guard">ガード</a><a href="#tactical-judgment">戦術判断</a><a href="#interrupt">強制中断</a>
-<h3>カードスキル（必殺技型）（3種類）</h3><a href="#enhanced-defense">強化防御</a><a href="#defense-barrier">防御結界</a><a href="#perfect-defense">完全防御</a>
-<h3>アクションスキル（13種類）</h3><a href="#power-up">威力強化</a><a href="#accuracy-up">命中強化</a><a href="#danmaku-up">弾幕強化</a><a href="#duration-up">持続強化</a><a href="#penetration-up">突破力強化</a><a href="#spirit-action-up">霊撃強化</a><a href="#spirit-range">霊撃範囲強化</a><a href="#repair-up">修復強化</a><a href="#support-up">支援強化</a><a href="#support-range">支援拡大</a><a href="#extra-attacks">攻撃回数増加</a><a href="#variable">ヴァリアブル</a><a href="#timing">タイミング調整</a>
-<h3>アクションスキル（必殺技型）（9種類）</h3><a href="#snipe">狙撃</a><a href="#shukuchi">縮地</a><a href="#enhanced-attack">強化攻撃</a><a href="#enhanced-accuracy">強化命中</a><a href="#enhanced-danmaku">強化弾幕</a><a href="#extended-danmaku">継続弾幕</a><a href="#area-attack">範囲攻撃</a><a href="#area-support">範囲支援</a><a href="#area-repair">範囲修復</a>
+<!DOCTYPE html><html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>スペルカードスキルリスト ― 千幻抄第二版</title><link rel="stylesheet" href="style.css"><style>.skill-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start}.skill-grid .skill{margin:0;min-width:0;overflow-wrap:anywhere}.skill.special{border-left-color:#b58a49}.skill .meta{margin:4px 0}.skill h3{font-size:19px}.skill .effect{border-top:1px solid #d5dfdc;padding-top:8px;margin-top:8px}.cost-total{font-size:.85rem;color:#526968}.quick-links a{display:inline-block;margin:2px 10px 2px 0}.skill-grid .skill:target{outline:2px solid #537d79;scroll-margin-top:16px}@media(max-width:700px){.skill-grid{grid-template-columns:1fr}}@media print{.skill-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.skill{break-inside:avoid}.quick-links{display:none}}</style></head><body><header><a href="index.html">千幻抄第二版</a><small>東方Project 二次創作TRPG</small></header><div class="layout"><nav aria-label="ページ内目次"><a href="index.html">トップページ</a><a href="spellcard.html">スペルカードルール</a><a href="spellcard-skill-list.html" aria-current="page">スペルカードスキルリスト</a><a href="#reading">データの読み方</a><a href="#quick">スキル一覧</a><a href="#card-skills">カードスキル</a><a href="#card-special">カードスキル（必殺技型）</a><a href="#action-skills">アクションスキル</a><a href="#action-special">アクションスキル（必殺技型）</a><a href="#reference">関連ルール</a><a href="tools.html">プレイ支援ツール</a></nav><main id="top"><p class="meta">戦闘データ ／ 千幻抄2.0</p><h1>スペルカードスキルリスト</h1><p>本章では、スペルカードの性能を強化し、戦闘中の行動をカスタマイズするためのスペルカードスキルを掲載します。取得に先立ち、<a href="combat-data.html">戦闘データルール</a>および<a href="spellcard.html">スペルカードルール</a>を参照してください。</p>
+
+<section id="reading">
+<h2>1. データの読み方</h2><p>各スペルカードについて、保有SCPを上限としてスキルを取得します。SCPはカードごとに独立して管理します。</p><div class="tablewrap"><table><thead><tr><th>項目</th><th>説明</th></tr></thead><tbody><tr><td>名称</td><td>スキルの名称です。</td></tr><tr><td>分類</td><td>カードスキルはそのカードの使用時に有効となります。アクションスキルは取得時に指定した個別のアクションに適用します。</td></tr><tr><td>取得対象</td><td>アクションスキルを設定できるアクションの種類です。弾幕は通常弾幕・持続弾幕、ショットは通常ショット・サブショット、ホーミングはホーミング・サブホーミングを指します。他者バフは攻撃判定強化・防御判定強化・弾幕攻撃強化です。</td></tr><tr><td>SCP</td><td>取得に必要なスペルカードポイントです。斜線で区切った数値は各レベルへの取得コストを表します。</td></tr><tr><td>最大Lv</td><td>取得可能なレベルの上限です。原文に上限の指定がある場合に表示します。</td></tr><tr><td>効果</td><td>取得または使用によって生じるルール上の効果です。</td></tr></tbody></table></div>
+<h3 id="spellcard-skill-list-h3-001">取得コスト</h3><p>「レベルごとに5」と記載されたスキルをLv3まで取得するには15点が必要です。「8/12/16/20/24」と記載されたスキルでは、Lv3までの取得に8＋12＋16＝36点が必要です。</p><div class="tablewrap"><table><thead><tr><th>例</th><th>Lv1</th><th>Lv2まで</th><th>Lv3まで</th></tr></thead><tbody><tr><td>HP強化</td><td>5</td><td>10</td><td>15</td></tr><tr><td>防御強化</td><td>8</td><td>20</td><td>36</td></tr></tbody></table></div>
+<h3 id="spellcard-skill-list-h3-002">必殺技型スキル</h3><p>必殺技型スキルは、1セッションにつき取得レベルに等しい回数まで使用できます。異なる必殺技型スキルは、重複不可と明記されていない限り、同時に適用できます。攻撃回数増加を取得したアクションでは、使用回数は攻撃1回ごとに数えます。</p>
+<h3 id="spellcard-skill-list-h3-003">補正の適用</h3><p>比率による補正は補正後能力に適用します。アクションスキルと必殺技型スキルによる比率補正は加算し、端数を切り上げます。その後、戦闘中のアクションによるバフを適用します。</p><div class="flow"><div>補正後能力<br>攻撃力14</div><div>威力強化Lv1・強化攻撃<br>＋10%＋50%</div><div>14×1.6＝22.4<br>切り上げて23</div></div><p>詳細は<a href="spellcard.html#skills">スペルカードスキルの共通ルール</a>を参照してください。</p></section>
+
+<section id="quick">
+<h2>2. スキル一覧</h2><p>名称を選択すると詳細データに移動します。</p><div class="toc quick-links">
+
+<h3 id="spellcard-skill-list-h3-004">カードスキル（11種類）</h3><a href="#hp-up">HP強化</a><a href="#defense-up">防御強化</a><a href="#spirit-up">霊撃防御強化</a><a href="#danmaku-reading">弾幕見切り</a><a href="#minor-extra">マイナーアクション追加</a><a href="#sub-extra">サブアクション追加</a><a href="#main-extra">メインアクション追加</a><a href="#interval-down">インターバル減少</a><a href="#guard">ガード</a><a href="#tactical-judgment">戦術判断</a><a href="#interrupt">強制中断</a>
+
+<h3 id="spellcard-skill-list-h3-005">カードスキル（必殺技型）（3種類）</h3><a href="#enhanced-defense">強化防御</a><a href="#defense-barrier">防御結界</a><a href="#perfect-defense">完全防御</a>
+
+<h3 id="spellcard-skill-list-h3-006">アクションスキル（13種類）</h3><a href="#power-up">威力強化</a><a href="#accuracy-up">命中強化</a><a href="#danmaku-up">弾幕強化</a><a href="#duration-up">持続強化</a><a href="#penetration-up">突破力強化</a><a href="#spirit-action-up">霊撃強化</a><a href="#spirit-range">霊撃範囲強化</a><a href="#repair-up">修復強化</a><a href="#support-up">支援強化</a><a href="#support-range">支援拡大</a><a href="#extra-attacks">攻撃回数増加</a><a href="#variable">ヴァリアブル</a><a href="#timing">タイミング調整</a>
+
+<h3 id="spellcard-skill-list-h3-007">アクションスキル（必殺技型）（9種類）</h3><a href="#snipe">狙撃</a><a href="#shukuchi">縮地</a><a href="#enhanced-attack">強化攻撃</a><a href="#enhanced-accuracy">強化命中</a><a href="#enhanced-danmaku">強化弾幕</a><a href="#extended-danmaku">継続弾幕</a><a href="#area-attack">範囲攻撃</a><a href="#area-support">範囲支援</a><a href="#area-repair">範囲修復</a>
 </div></section>
-<section id="card-skills"><h2>3. カードスキル</h2><div class="skill-grid">
-<article class="skill" id="hp-up"><h3>HP強化</h3>
-<p class="meta">SCP：レベル当たり5</p>
-<div class="effect"><p>レベルごとにHP+10%</p></div>
-</article>
-<article class="skill" id="defense-up"><h3>防御強化</h3>
-<p class="meta">SCP：8/12/16/20/24（最大5Lv）</p>
-<p class="cost-total">累積SCP：Lv1＝8 ／ Lv2＝20 ／ Lv3＝36 ／ Lv4＝56 ／ Lv5＝80</p>
-<div class="effect"><p>レベルごとに防御判定値+1</p></div>
-</article>
-<article class="skill" id="spirit-up"><h3>霊撃力強化</h3>
-<p class="meta">SCP：レベル当たり6</p>
-<div class="effect"><p>レベルごとに霊撃力+20%</p></div>
-</article>
-<article class="skill" id="danmaku-reading"><h3>弾幕見切り</h3>
-<p class="meta">SCP：20/40（最大2Lv）</p>
-<p class="cost-total">累積SCP：Lv1＝20 ／ Lv2＝60</p>
-<div class="effect"><p>レベルごとにファンブル値+1</p></div>
-<p class="cost-total">関連：<a href="combat.html">戦闘ルール</a></p>
-</article>
-<article class="skill" id="minor-extra"><h3>マイナーアクション追加</h3>
-<p class="meta">SCP：20/40（最大2Lv）</p>
-<p class="cost-total">累積SCP：Lv1＝20 ／ Lv2＝60</p>
-<div class="effect"><p>レベルごとにマイナーアクション枠+1</p></div>
-</article>
-<article class="skill" id="sub-extra"><h3>サブアクション追加</h3>
-<p class="meta">SCP：30（最大1Lv）</p>
-<div class="effect"><p>サブアクション枠+1</p></div>
-</article>
-<article class="skill" id="main-extra"><h3>メインアクション追加</h3>
-<p class="meta">SCP：50</p>
-<div class="effect"><p>メインアクション枠+1</p></div>
-</article>
-<article class="skill" id="interval-down"><h3>インターバル減少</h3>
-<p class="meta">SCP：40/60（最大2Lv）</p>
-<p class="cost-total">累積SCP：Lv1＝40 ／ Lv2＝100</p>
-<div class="effect"><p>レベルごとにインターバル-1</p></div>
-<p class="cost-total">関連：<a href="spellcard.html#sequence">スペルカードルール</a></p>
-</article>
-<article class="skill" id="guard"><h3>ガード</h3>
-<p class="meta">SCP：8/12/16/20/24（最大5Lv）</p>
-<p class="cost-total">累積SCP：Lv1＝8 ／ Lv2＝20 ／ Lv3＝36 ／ Lv4＝56 ／ Lv5＝80</p>
-<div class="effect"><p>各シークエンスごとに、Lv回までガードを実行可能。</p><p>ガードは防御判定の一種で、回避ファンブルを無視する。</p><p>また、ガード失敗時は防御に失敗し被弾するが、霊撃力と等しいダメージを軽減する。</p><p>ガード可能回数は戦闘開始時、および各シークエンス開始ごとに最大まで補充される。</p><p>（シークエンス終了後も次のシークエンス開始まで残りのガードを使用可能）</p><p>スペルブレイクすると、次のスペルカードでガードが可能であっても、シークエンス開始までガードの使用権を失う。</p></div>
-<p class="cost-total">関連：<a href="combat.html">戦闘ルール</a></p>
-</article>
-<article class="skill" id="tactical-judgment"><h3>戦術判断</h3>
-<p class="meta">SCP：レベル当たり2</p>
-<div class="effect"><p>レベルごとに戦闘開始時に決定したカウントを変更できる幅+1</p><p>初期の±1から、±2、±3…と増加する。</p></div>
-<p class="cost-total">関連：<a href="combat.html">戦闘ルール</a></p>
-</article>
-<article class="skill" id="interrupt"><h3>強制中断</h3>
-<p class="meta">SCP：レベル当たり20、最大3Lv</p>
-<div class="effect"><p>1セッションにレベル回まで、任意のカウントでシークエンスを中断し、次カウントからシークエンスを開始してよい。</p><p>カウントのシークエンス終了処理時に宣言する。</p></div>
-<p class="cost-total">関連：<a href="combat.html">戦闘ルール</a></p>
-</article>
+
+<section id="card-skills">
+<h2>3. カードスキル</h2><div class="skill-grid">
+
+<article class="skill" id="hp-up">
+<h3 id="spellcard-skill-list-h3-008">HP強化</h3><p class="meta">SCP：レベル当たり5</p><div class="effect"><p>レベルごとにHP+10%</p></div></article>
+
+<article class="skill" id="defense-up">
+<h3 id="spellcard-skill-list-h3-009">防御強化</h3><p class="meta">SCP：8/12/16/20/24（最大5Lv）</p><p class="cost-total">累積SCP：Lv1＝8 ／ Lv2＝20 ／ Lv3＝36 ／ Lv4＝56 ／ Lv5＝80</p><div class="effect"><p>レベルごとに防御判定値+1</p></div></article>
+
+<article class="skill" id="spirit-up">
+<h3 id="spellcard-skill-list-h3-010">霊撃防御強化</h3><p class="meta">SCP：5/10/15/20/25（最大5Lv）</p><p class="cost-total">累積SCP：Lv1＝5 ／ Lv2＝15 ／ Lv3＝30 ／ Lv4＝50 ／ Lv5＝75</p><div class="effect"><p>レベルごとにガード失敗時および防御態勢のダメージ減少+20%</p></div></article>
+
+<article class="skill" id="danmaku-reading">
+<h3 id="spellcard-skill-list-h3-011">弾幕見切り</h3><p class="meta">SCP：20/40（最大2Lv）</p><p class="cost-total">累積SCP：Lv1＝20 ／ Lv2＝60</p><div class="effect"><p>レベルごとにファンブル値+1</p></div></article>
+
+<article class="skill" id="minor-extra">
+<h3 id="spellcard-skill-list-h3-012">マイナーアクション追加</h3><p class="meta">SCP：20/40（最大2Lv）</p><p class="cost-total">累積SCP：Lv1＝20 ／ Lv2＝60</p><div class="effect"><p>レベルごとにマイナーアクション枠+1</p></div></article>
+
+<article class="skill" id="sub-extra">
+<h3 id="spellcard-skill-list-h3-013">サブアクション追加</h3><p class="meta">SCP：30（最大1Lv）</p><div class="effect"><p>サブアクション枠+1</p></div></article>
+
+<article class="skill" id="main-extra">
+<h3 id="spellcard-skill-list-h3-014">メインアクション追加</h3><p class="meta">SCP：50</p><div class="effect"><p>メインアクション枠+1</p></div></article>
+
+<article class="skill" id="interval-down">
+<h3 id="spellcard-skill-list-h3-015">インターバル減少</h3><p class="meta">SCP：40/60（最大2Lv）</p><p class="cost-total">累積SCP：Lv1＝40 ／ Lv2＝100</p><div class="effect"><p>レベルごとにインターバル-1</p></div></article>
+
+<article class="skill" id="guard">
+<h3 id="spellcard-skill-list-h3-016">ガード</h3><p class="meta">SCP：8/12/16/20/24（最大5Lv）</p><p class="cost-total">累積SCP：Lv1＝8 ／ Lv2＝20 ／ Lv3＝36 ／ Lv4＝56 ／ Lv5＝80</p><div class="effect"><p>各シークエンスごとに、Lv回までガードを実行可能。</p><p>ガードは防御判定の一種で、回避ファンブルを無視する。</p><p>また、ガード失敗時は防御に失敗し被弾するが、霊撃力と等しいダメージを軽減する。</p><p>ガード可能回数は戦闘開始時、および各シークエンス開始ごとに最大まで補充される。</p><p>（シークエンス終了後も次のシークエンス開始まで残りのガードを使用可能）</p><p>スペルブレイクすると、次のスペルカードでガードが可能であっても、シークエンス開始までガードの使用権を失う。</p></div></article>
+
+<article class="skill" id="tactical-judgment">
+<h3 id="spellcard-skill-list-h3-017">戦術判断</h3><p class="meta">SCP：レベル当たり2</p><div class="effect"><p>レベルごとに戦闘開始時に決定したカウントを変更できる幅+1</p><p>初期の±1から、±2、±3…と増加する。</p></div></article>
+
+<article class="skill" id="interrupt">
+<h3 id="spellcard-skill-list-h3-018">強制中断</h3><p class="meta">SCP：レベル当たり20、最大3Lv</p><div class="effect"><p>1セッションにレベル回まで、任意のカウントでシークエンスを中断し、次カウントからシークエンスを開始してよい。</p><p>カウントのシークエンス終了処理時に宣言する。</p></div></article>
 </div><p><a href="#quick">スキル一覧に戻る</a></p></section>
-<section id="card-special"><h2>4. カードスキル（必殺技型）</h2><div class="skill-grid">
-<article class="skill special" id="enhanced-defense"><h3>強化防御</h3>
-<p class="meta">SCP：レベルごとに12</p>
-<p class="meta">必殺技型 ／ セッションにつきLv回</p>
-<div class="effect"><p>防御の達成値+4、回避の場合はファンブルを無視する。</p></div>
-</article>
-<article class="skill special" id="defense-barrier"><h3>防御結界</h3>
-<p class="meta">SCP：レベルごとに6</p>
-<p class="meta">必殺技型 ／ セッションにつきLv回</p>
-<div class="effect"><p>1回の攻撃で複数の味方が攻撃を受ける場合、カバーリングの範囲を「味方陣営全体」に拡大</p><p>（すべての攻撃がカバーリングの使用者を対象とする。この場合は、1回のガード回数ですべての攻撃にガードを実行してよい）</p></div>
-<p class="cost-total">関連：<a href="spellcard.html#minor-actions">スペルカードルール</a></p>
-</article>
-<article class="skill special" id="perfect-defense"><h3>完全防御</h3>
-<p class="meta">SCP：レベルごとに12</p>
-<p class="meta">必殺技型 ／ セッションにつきLv回</p>
-<div class="effect"><p>自身への1回の攻撃（カバーリングによって対象を変更した場合も含む）を無効にする</p><p>※防御結界と重ねることで範囲攻撃を完全防御可能</p></div>
-<p class="cost-total">関連：<a href="combat.html">戦闘ルール</a></p>
-</article>
+
+<section id="card-special">
+<h2>4. カードスキル（必殺技型）</h2><div class="skill-grid">
+
+<article class="skill special" id="enhanced-defense">
+<h3 id="spellcard-skill-list-h3-019">強化防御</h3><p class="meta">SCP：レベルごとに12</p><div class="effect"><p>防御の達成値+4、回避の場合はファンブルを無視する。</p></div></article>
+
+<article class="skill special" id="defense-barrier">
+<h3 id="spellcard-skill-list-h3-020">防御結界</h3><p class="meta">SCP：レベルごとに6</p><div class="effect"><p>1回の攻撃で複数の味方が攻撃を受ける場合、カバーリングの範囲を「味方陣営全体」に拡大</p><p>（すべての攻撃がカバーリングの使用者を対象とする。この場合は、1回のガード回数ですべての攻撃にガードを実行してよい）</p></div></article>
+
+<article class="skill special" id="perfect-defense">
+<h3 id="spellcard-skill-list-h3-021">完全防御</h3><p class="meta">SCP：レベルごとに12</p><div class="effect"><p>自身への1回の攻撃（カバーリングによって対象を変更した場合も含む）を無効にする</p><p>※防御結界と重ねることで範囲攻撃を完全防御可能</p></div></article>
 </div><p><a href="#quick">スキル一覧に戻る</a></p></section>
-<section id="action-skills"><h2>5. アクションスキル</h2><div class="skill-grid">
-<article class="skill" id="power-up"><h3>威力強化</h3>
-<p class="meta">取得対象：ショット・ホーミング・近接攻撃</p>
-<p class="meta">SCP：レベルごとに5</p>
-<div class="effect"><p>レベルごとに攻撃力+10%</p></div>
-</article>
-<article class="skill" id="accuracy-up"><h3>命中強化</h3>
-<p class="meta">取得対象：ショット・ホーミング・近接攻撃</p>
-<p class="meta">SCP：4/8/12/16/20（最大Lv5）</p>
-<p class="cost-total">累積SCP：Lv1＝4 ／ Lv2＝12 ／ Lv3＝24 ／ Lv4＝40 ／ Lv5＝60</p>
-<div class="effect"><p>レベルごとに命中達成値+1</p></div>
-</article>
-<article class="skill" id="danmaku-up"><h3>弾幕強化</h3>
-<p class="meta">取得対象：弾幕</p>
-<p class="meta">SCP：レベルごとに5</p>
-<div class="effect"><p>レベルごとに弾幕強度+10%</p></div>
-</article>
-<article class="skill" id="duration-up"><h3>持続強化</h3>
-<p class="meta">取得対象：弾幕</p>
-<p class="meta">SCP：4/8/12/16/20（最大Lv5）</p>
-<p class="cost-total">累積SCP：Lv1＝4 ／ Lv2＝12 ／ Lv3＝24 ／ Lv4＝40 ／ Lv5＝60</p>
-<div class="effect"><p>レベルごとに弾幕の持続カウント+1</p></div>
-</article>
-<article class="skill" id="penetration-up"><h3>突破力強化</h3>
-<p class="meta">取得対象：近接攻撃</p>
-<p class="meta">SCP：レベルごとに4</p>
-<div class="effect"><p>レベルごとに突破力+20%</p></div>
-</article>
-<article class="skill" id="spirit-action-up"><h3>霊撃強化</h3>
-<p class="meta">取得対象：霊撃</p>
-<p class="meta">SCP：レベルごとに5</p>
-<div class="effect"><p>レベルごとに霊撃による弾幕強度低下+10%</p></div>
-</article>
-<article class="skill" id="spirit-range"><h3>霊撃範囲強化</h3>
-<p class="meta">取得対象：霊撃</p>
-<p class="meta">SCP：レベルごとに20</p>
-<div class="effect"><p>レベルごとに追加で1つの弾幕を選んで弾幕強度低下を適用できる</p></div>
-</article>
-<article class="skill" id="repair-up"><h3>修復強化</h3>
-<p class="meta">取得対象：修復</p>
-<p class="meta">SCP：レベルごとに5</p>
-<div class="effect"><p>レベルごとに修復によるHP回復+10%</p></div>
-</article>
-<article class="skill" id="support-up"><h3>支援強化</h3>
-<p class="meta">取得対象：他者バフ</p>
-<p class="meta">SCP：10/20（最大Lv2）</p>
-<p class="cost-total">累積SCP：Lv1＝10 ／ Lv2＝30</p>
-<div class="effect"><p>レベルごとに他者へのバフの効果+1（重複は回数をカウントする）</p></div>
-</article>
-<article class="skill" id="support-range"><h3>支援拡大</h3>
-<p class="meta">取得対象：他者バフ</p>
-<p class="meta">SCP：10/20/30（最大3Lv）</p>
-<p class="cost-total">累積SCP：Lv1＝10 ／ Lv2＝30 ／ Lv3＝60</p>
-<div class="effect"><p>レベルごとに他者へのバフの対象+1</p></div>
-</article>
-<article class="skill" id="extra-attacks"><h3>攻撃回数増加</h3>
-<p class="meta">取得対象：ショット・ホーミング・近接攻撃</p>
-<p class="meta">SCP：40/60（最大2Lv）</p>
-<p class="cost-total">累積SCP：Lv1＝40 ／ Lv2＝100</p>
-<div class="effect"><p>1アクションでの攻撃回数を+1</p><p>必殺技型スキルの使用回数制限はアクションではなく攻撃1回ごとにカウントする</p></div>
-</article>
-<article class="skill" id="variable"><h3>ヴァリアブル</h3>
-<p class="meta">取得対象：すべてのアクション</p>
-<p class="meta">SCP：6</p>
-<div class="effect"><p>指定したアクションについて、同じメイン・サブ・マイナーの別のアクションを新たに追加し、</p><p>どちらかを選択可能とする。</p><p>ヴァリアブルで設定した2つのアクションは同じSCPを上限として使用可能。</p><p>（例えば、SCP20を消費して、どちらのアクションもSCP20までスキルを設定可能）</p><p>アクションの選択は自分の前アクションの終了時に行う。（各シークエンス初回のアクションがヴァリアブルである場合はシークエンス開始時に選択する）</p></div>
-<p class="cost-total">関連：<a href="spellcard.html">スペルカードルール</a></p>
-</article>
-<article class="skill" id="timing"><h3>タイミング調整</h3>
-<p class="meta">取得対象：すべてのアクション</p>
-<p class="meta">SCP：レベルごとに5（最大4Lv）／ ショットおよび霊撃に設定する場合はレベルごとに3（最大6Lv）</p>
-<div class="effect"><p>レベルごとに、指定したアクションの実行カウントを前後に1だけ変更可能とする。</p><p>カウントの選択は自分の前アクションの終了時に行う。（各シークエンス初回のアクションがタイミング調整可能である場合はシークエンス開始時に選択する）</p><p>同一カウントに2つ以上のアクションは実行できず、サブアクションとメインアクションは実行順を変更できない。</p><p>マイナーアクションは実行順の変更が発生しても良い。</p><p>何らかのアクションが終了した際に、残りのマイナーアクションは「移動幅」の範囲ですべて自由に決めてよいし、マイナーアクションを実行するまでの間、各アクション終了ごとに「移動幅」の範囲で自由にマイナーアクションを再配置してよい。</p><p>また、メインアクションとサブアクションの配置の制限を満たさない変更はできない。</p></div>
-<p class="cost-total">関連：<a href="spellcard.html#sequence">スペルカードルール</a></p>
-</article>
+
+<section id="action-skills">
+<h2>5. アクションスキル</h2><div class="skill-grid">
+
+<article class="skill" id="power-up">
+<h3 id="spellcard-skill-list-h3-022">威力強化</h3><p class="meta">取得対象：ショット・ホーミング・近接攻撃</p><p class="meta">SCP：レベルごとに5</p><div class="effect"><p>レベルごとに攻撃力+10%</p></div></article>
+
+<article class="skill" id="accuracy-up">
+<h3 id="spellcard-skill-list-h3-023">命中強化</h3><p class="meta">取得対象：ショット・ホーミング・近接攻撃</p><p class="meta">SCP：4/8/12/16/20（最大Lv5）</p><p class="cost-total">累積SCP：Lv1＝4 ／ Lv2＝12 ／ Lv3＝24 ／ Lv4＝40 ／ Lv5＝60</p><div class="effect"><p>レベルごとに命中達成値+1</p></div></article>
+
+<article class="skill" id="danmaku-up">
+<h3 id="spellcard-skill-list-h3-024">弾幕強化</h3><p class="meta">取得対象：弾幕</p><p class="meta">SCP：レベルごとに5</p><div class="effect"><p>レベルごとに弾幕強度+10%</p></div></article>
+
+<article class="skill" id="duration-up">
+<h3 id="spellcard-skill-list-h3-025">持続強化</h3><p class="meta">取得対象：弾幕</p><p class="meta">SCP：4/8/12/16/20（最大Lv5）</p><p class="cost-total">累積SCP：Lv1＝4 ／ Lv2＝12 ／ Lv3＝24 ／ Lv4＝40 ／ Lv5＝60</p><div class="effect"><p>レベルごとに弾幕の持続カウント+1</p></div></article>
+
+<article class="skill" id="penetration-up">
+<h3 id="spellcard-skill-list-h3-026">突破力強化</h3><p class="meta">取得対象：近接攻撃</p><p class="meta">SCP：レベルごとに4</p><div class="effect"><p>レベルごとに突破力+20%</p></div></article>
+
+<article class="skill" id="spirit-action-up">
+<h3 id="spellcard-skill-list-h3-027">霊撃強化</h3><p class="meta">取得対象：霊撃</p><p class="meta">SCP：レベルごとに5</p><div class="effect"><p>レベルごとに霊撃による弾幕強度低下+20%</p></div></article>
+
+<article class="skill" id="spirit-range">
+<h3 id="spellcard-skill-list-h3-028">霊撃範囲強化</h3><p class="meta">取得対象：霊撃</p><p class="meta">SCP：レベルごとに20</p><div class="effect"><p>レベルごとに追加で1つの弾幕を選んで弾幕強度低下を適用できる</p></div></article>
+
+<article class="skill" id="repair-up">
+<h3 id="spellcard-skill-list-h3-029">修復強化</h3><p class="meta">取得対象：修復</p><p class="meta">SCP：レベルごとに5</p><div class="effect"><p>レベルごとに修復によるHP回復+20%</p></div></article>
+
+<article class="skill" id="support-up">
+<h3 id="spellcard-skill-list-h3-030">支援強化</h3><p class="meta">取得対象：他者バフ</p><p class="meta">SCP：10/20（最大Lv2）</p><p class="cost-total">累積SCP：Lv1＝10 ／ Lv2＝30</p><div class="effect"><p>レベルごとに他者へのバフの効果+1（重複は回数をカウントする）</p></div></article>
+
+<article class="skill" id="support-range">
+<h3 id="spellcard-skill-list-h3-031">支援拡大</h3><p class="meta">取得対象：他者バフ</p><p class="meta">SCP：10/20/30（最大3Lv）</p><p class="cost-total">累積SCP：Lv1＝10 ／ Lv2＝30 ／ Lv3＝60</p><div class="effect"><p>レベルごとに他者へのバフの対象+1</p></div></article>
+
+<article class="skill" id="extra-attacks">
+<h3 id="spellcard-skill-list-h3-032">攻撃回数増加</h3><p class="meta">取得対象：ショット・ホーミング・近接攻撃</p><p class="meta">SCP：40/60（最大2Lv）</p><p class="cost-total">累積SCP：Lv1＝40 ／ Lv2＝100</p><div class="effect"><p>1アクションでの攻撃回数を+1</p><p>必殺技型スキルの使用回数制限はアクションではなく攻撃1回ごとにカウントする</p></div></article>
+
+<article class="skill" id="variable">
+<h3 id="spellcard-skill-list-h3-033">ヴァリアブル</h3><p class="meta">取得対象：すべてのアクション</p><p class="meta">SCP：6</p><div class="effect"><p>指定したアクションについて、同じメイン・サブ・マイナーの別のアクションを新たに追加し、</p><p>どちらかを選択可能とする。</p><p>ヴァリアブルで設定した2つのアクションは同じSCPを上限として使用可能。</p><p>（例えば、SCP20を消費して、どちらのアクションもSCP20までスキルを設定可能）</p><p>アクションの選択は自分の前アクションの終了時に行う。（各シークエンス初回のアクションがヴァリアブルである場合はシークエンス開始時に選択する）</p><p>消費SCPは6点に、2つの選択肢のうち高い方の消費SCPを加えた値です。例えば一方が20点、他方が12点なら合計26点です。</p></div></article>
+
+<article class="skill" id="timing">
+<h3 id="spellcard-skill-list-h3-034">タイミング調整</h3><p class="meta">取得対象：すべてのアクション</p><p class="meta">SCP：レベルごとに5（最大4Lv）／ ショットおよび霊撃に設定する場合はレベルごとに3（最大6Lv）</p><div class="effect"><p>レベルごとに、指定したアクションの実行カウントを前後に1だけ変更可能とする。</p><p>カウントの選択は自分の前アクションの終了時に行う。（各シークエンス初回のアクションがタイミング調整可能である場合はシークエンス開始時に選択する）</p><p>同一カウントに2つ以上のアクションは実行できず、サブアクションとメインアクションは実行順を変更できない。</p><p>マイナーアクションは実行順の変更が発生しても良い。</p><p>　何らかのアクションが終了した際に、残りのマイナーアクションは「移動幅」の範囲ですべて自由に決めてよいし、マイナーアクションを実行するまでの間、各アクション終了ごとに「移動幅」の範囲で自由にマイナーアクションを再配置してよい。</p><p>また、メインアクションとサブアクションの配置の制限を満たさない変更はできない。</p></div></article>
 </div><p><a href="#quick">スキル一覧に戻る</a></p></section>
-<section id="action-special"><h2>6. アクションスキル（必殺技型）</h2><div class="skill-grid">
-<article class="skill special" id="snipe"><h3>狙撃</h3>
-<p class="meta">取得対象：ショット</p>
-<p class="meta">SCP：レベルごとに4</p>
-<p class="meta">必殺技型 ／ セッションにつきLv回</p>
-<div class="effect"><p>前衛・後衛の影響を無視してショットを実行可能</p></div>
-<p class="cost-total">関連：<a href="combat.html">戦闘ルール</a></p>
-</article>
-<article class="skill special" id="shukuchi"><h3>縮地</h3>
-<p class="meta">取得対象：近接攻撃</p>
-<p class="meta">SCP：レベルごとに10</p>
-<p class="meta">必殺技型 ／ セッションにつきLv回</p>
-<div class="effect"><p>前衛・後衛の影響を無視して近接攻撃を実行可能</p></div>
-<p class="cost-total">関連：<a href="combat.html">戦闘ルール</a></p>
-</article>
-<article class="skill special" id="enhanced-attack"><h3>強化攻撃</h3>
-<p class="meta">取得対象：ショット・ホーミング・近接攻撃</p>
-<p class="meta">SCP：レベルごとに12</p>
-<p class="meta">必殺技型 ／ セッションにつきLv回</p>
-<div class="effect"><p>攻撃の攻撃力+50%</p></div>
-</article>
-<article class="skill special" id="enhanced-accuracy"><h3>強化命中</h3>
-<p class="meta">取得対象：ショット・ホーミング・近接攻撃</p>
-<p class="meta">SCP：レベルごとに12</p>
-<p class="meta">必殺技型 ／ セッションにつきLv回</p>
-<div class="effect"><p>攻撃の命中達成値+4</p></div>
-</article>
-<article class="skill special" id="enhanced-danmaku"><h3>強化弾幕</h3>
-<p class="meta">取得対象：弾幕</p>
-<p class="meta">SCP：レベルごとに12</p>
-<p class="meta">必殺技型 ／ セッションにつきLv回</p>
-<div class="effect"><p>弾幕強度+50%</p></div>
-</article>
-<article class="skill special" id="extended-danmaku"><h3>継続弾幕</h3>
-<p class="meta">取得対象：弾幕</p>
-<p class="meta">SCP：レベルごとに12</p>
-<p class="meta">必殺技型 ／ セッションにつきLv回</p>
-<div class="effect"><p>持続カウント+6</p></div>
-</article>
-<article class="skill special" id="area-attack"><h3>範囲攻撃</h3>
-<p class="meta">取得対象：ショット・ホーミング・近接攻撃</p>
-<p class="meta">SCP：レベルごとに16</p>
-<p class="meta">必殺技型 ／ セッションにつきLv回</p>
-<div class="effect"><p>攻撃対象を「攻撃可能な敵陣営全体」に拡大</p></div>
-</article>
-<article class="skill special" id="area-support"><h3>範囲支援</h3>
-<p class="meta">取得対象：他者バフ</p>
-<p class="meta">SCP：レベルごとに12</p>
-<p class="meta">必殺技型 ／ セッションにつきLv回</p>
-<div class="effect"><p>他者へのバフの対象を「味方陣営全体」に拡大</p></div>
-</article>
-<article class="skill special" id="area-repair"><h3>範囲修復</h3>
-<p class="meta">取得対象：修復</p>
-<p class="meta">SCP：レベルごとに18</p>
-<p class="meta">必殺技型 ／ セッションにつきLv回</p>
-<div class="effect"><p>修復の対象を「味方陣営全体」に拡大</p></div>
-</article>
+
+<section id="action-special">
+<h2>6. アクションスキル（必殺技型）</h2><div class="skill-grid">
+
+<article class="skill special" id="snipe">
+<h3 id="spellcard-skill-list-h3-035">狙撃</h3><p class="meta">取得対象：ショット</p><p class="meta">SCP：レベルごとに4</p><div class="effect"><p>前衛・後衛の影響を無視してショットを実行可能</p></div></article>
+
+<article class="skill special" id="shukuchi">
+<h3 id="spellcard-skill-list-h3-036">縮地</h3><p class="meta">取得対象：近接攻撃</p><p class="meta">SCP：レベルごとに10</p><div class="effect"><p>前衛・後衛の影響を無視して近接攻撃を実行可能</p></div></article>
+
+<article class="skill special" id="enhanced-attack">
+<h3 id="spellcard-skill-list-h3-037">強化攻撃</h3><p class="meta">取得対象：ショット・ホーミング・近接攻撃</p><p class="meta">SCP：レベルごとに12</p><div class="effect"><p>攻撃の攻撃力+50%</p></div></article>
+
+<article class="skill special" id="enhanced-accuracy">
+<h3 id="spellcard-skill-list-h3-038">強化命中</h3><p class="meta">取得対象：ショット・ホーミング・近接攻撃</p><p class="meta">SCP：レベルごとに12</p><div class="effect"><p>攻撃の命中達成値+4</p></div></article>
+
+<article class="skill special" id="enhanced-danmaku">
+<h3 id="spellcard-skill-list-h3-039">強化弾幕</h3><p class="meta">取得対象：弾幕</p><p class="meta">SCP：レベルごとに12</p><div class="effect"><p>弾幕強度+50%</p></div></article>
+
+<article class="skill special" id="extended-danmaku">
+<h3 id="spellcard-skill-list-h3-040">継続弾幕</h3><p class="meta">取得対象：弾幕</p><p class="meta">SCP：レベルごとに12</p><div class="effect"><p>持続カウント+6</p></div></article>
+
+<article class="skill special" id="area-attack">
+<h3 id="spellcard-skill-list-h3-041">範囲攻撃</h3><p class="meta">取得対象：ショット・ホーミング・近接攻撃</p><p class="meta">SCP：レベルごとに16</p><div class="effect"><p>攻撃対象を「攻撃可能な敵陣営全体」に拡大</p></div></article>
+
+<article class="skill special" id="area-support">
+<h3 id="spellcard-skill-list-h3-042">範囲支援</h3><p class="meta">取得対象：他者バフ</p><p class="meta">SCP：レベルごとに12</p><div class="effect"><p>他者へのバフの対象を「味方陣営全体」に拡大</p></div></article>
+
+<article class="skill special" id="area-repair">
+<h3 id="spellcard-skill-list-h3-043">範囲修復</h3><p class="meta">取得対象：修復</p><p class="meta">SCP：レベルごとに18</p><div class="effect"><p>修復の対象を「味方陣営全体」に拡大</p></div></article>
 </div><p><a href="#quick">スキル一覧に戻る</a></p></section>
-<section id="reference"><h2>7. 関連ルール</h2><div class="toc"><a href="character.html">キャラクター作成ルール</a><a href="combat-data.html">戦闘データルール</a><a href="spellcard.html">スペルカードルール</a><a href="combat.html">戦闘ルール</a><a href="growth.html">成長ルール</a><a href="character-sheet.html">キャラクターシートツール</a><a href="combat-tool.html">戦闘補助ツール</a></div></section></main></div><footer>千幻抄第二版（千幻抄2.0） ／ スペルカードスキルリスト ／ <a href="license.html">二次使用条件</a></footer></body></html>
+
+<section id="reference">
+<h2>7. 関連ルール</h2><div class="toc"><a href="character.html">キャラクター作成ルール</a><a href="combat-data.html">戦闘データルール</a><a href="spellcard.html">スペルカードルール</a><a href="combat.html">戦闘ルール</a><a href="growth.html">成長ルール</a><a href="tools.html#sheet">キャラクターシートツール</a><a href="tools.html#battle">戦闘補助ツール</a></div></section><p class="toc"><a href="#top">ページの先頭へ</a><a href="index.html">ルールブックの目次へ</a></p></main></div><footer>千幻抄第二版（千幻抄2.0） ／ スペルカードスキルリスト ／ <a href="license.html">二次使用条件</a></footer></body></html>

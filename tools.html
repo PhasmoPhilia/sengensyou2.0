@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ja"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>プレイ支援ツール ― 千幻抄第二版</title>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><a href="index.html">千幻抄第二版</a><small>東方Project 二次創作TRPG</small></header>
+<div class="layout">
+<nav aria-label="ページ内目次">
+<a href="index.html">トップページ</a>
+<a href="tools.html" aria-current="page">プレイ支援ツール</a>
+<a href="#download">1. 入手と起動</a>
+<a href="#sheet">2. キャラクターシート</a>
+<a href="#transfer">3. GMへの受け渡し</a>
+<a href="#battle">4. 戦闘補助ツール</a>
+<a href="#save">5. 保存と再開</a>
+<a href="#help">困ったときは</a>
+</nav>
+<main id="top"><p class="meta">プレイガイド ／ 千幻抄2.0</p>
+<h1>プレイ支援ツール</h1>
+<p class="prose">プレイヤーはキャラクターシートでスペルカードを組み、GMはそのデータを戦闘盤に読み込んで、弾幕や行動のタイミングを管理できます。どちらのツールも、展開したファイルを手元のブラウザで開いて使います。</p>
+
+<section id="download">
+<h2>1. 入手と起動</h2>
+<div class="skill">
+<h3 id="tools-h3-001"><a href="tools.zip" download>支援ツール一式をダウンロード（ZIP）</a></h3>
+<p>Webキャラクターシート、戦闘補助ツール、アイコン、操作説明書（README.md）を収録しています。</p></div>
+<ol><li>ZIPファイル全体を展開します。Windowsではファイルを右クリックし、「すべて展開」を選びます。</li>
+<li><code>sengensyou-tools</code> の中の <code>src</code> フォルダーを開き、下表のファイルをダブルクリックします。エディターが開く場合は「プログラムから開く」でブラウザを選びます。</li></ol>
+<div class="tablewrap"><table><thead><tr><th>使う人</th><th>開くファイル</th><th>主な用途</th></tr></thead><tbody>
+<tr><td>プレイヤー</td><td><code>character.html</code></td><td>キャラクターの作成、成長、セッション中の参照</td></tr>
+<tr><td>GM</td><td><code>battle.html</code></td><td>戦闘の進行、弾幕とHPの管理、振り返り</td></tr></tbody></table></div>
+<p>HTMLだけを移動すると、計算やアイコンの表示に必要なファイルを読み込めません。フォルダーの構成を保ってください。</p></section>
+
+<section id="sheet">
+<h2>2. Webキャラクターシート</h2>
+
+<h3 id="tools-h3-002">キャラクターを作る</h3>
+<ol><li>名前と二つ名を入力します。イラストは選択ボタンにドロップして登録できます。</li>
+<li><a href="archetype-list.html">類型</a>を3つ選び、提示された進行力から合計4個にチェックを入れます。同じ進行力を複数選ぶとレベルが上がります。類型スキルや幻想能力は、名前にマウスを重ねると効果を読めます。</li>
+<li><a href="connection.html">コネクション</a>を選びます。取得・変換先や変換元は使用時に決められます。</li>
+<li>初期作成では保有SCPを30とし、戦闘タイプを2つ選びます。成長後は「成長状況」で<a href="growth.html">成長点</a>に応じた項目を選択します。</li></ol>
+
+<h3 id="tools-h3-003">スペルカードを準備する</h3>
+<p>「＋ スペルカード」でカードを増やし、名前、アクション、<a href="spellcard-skill-list.html">スキル</a>を設定します。消費SCPはカードごとに確認してください。アイコンをドラッグすると位置を変更できます。ヴァリアブルの上下のアイコンは一緒に移動します。</p>
+
+<p id="position">位置0がシークエンスの開始カウントです。例えば、開始カウント5で位置3・7・12に配置すると、カウント8・12・17に実行します。</p>
+<p>使うカードを「持ち込み」で最大2枚選び、「セッションへ」を押します。セッション中もメモ、攻撃・弾幕の倍率、幻想能力とコネクションの使用状況を変更できます。</p></section>
+
+<section id="transfer">
+<h2>3. GMへの受け渡し</h2>
+<div class="flow"><div><strong>プレイヤー</strong><br>「JSON保存」で書き出す</div><div><strong>受け渡し</strong><br>JSONと肖像画像を別々に渡す</div><div><strong>GM</strong><br>対象の「シート読込」で登録する</div></div>
+<p class="notice">キャラクターJSONには設定文とメモも含まれます。GMに渡す前に、共有してよい内容か確認してください。</p>
+<p>GMは左側のPC、右側のNPCのうち、登録先の「シート読込」を押します。新しい参加者には先に「＋ 追加」でレーンを作ります。画像は肖像欄にドロップします。</p>
+<p>既存のレーンに読み込むと、そのキャラクターのHP・必殺技の残数・配置済みシークエンスがリセットされます。配置済みの弾幕と肖像は残ります。戦闘盤での編集は、元のキャラクターJSONには書き戻されません。</p></section>
+
+<section id="battle">
+<h2>4. 戦闘補助ツール</h2>
+<p>GMが盤面を操作し、参加者には画面を共有します。端末間の自動同期はありません。</p>
+
+<h3 id="tools-h3-004">最初の弾幕を配置する</h3>
+<ol><li>持ち込みにチェックしたスペル名を押して、シークエンスを配置します。最初のバーは現在カウントから始まります。開始位置はバーをドラッグして調整します。</li>
+<li>弾幕アイコンを右クリックし、「弾幕を配置」を選びます。溜め弾幕を選んだ場合は、強度を20％増やして切り上げます。</li>
+<li>「進む」でカウントを進めます。カウント6に持続5の弾幕を置くと、10まで効果があり、11で合計強度から外れます。</li></ol>
+<div class="tablewrap"><table><thead><tr><th>操作したいこと</th><th>操作方法</th></tr></thead><tbody>
+<tr><th>霊撃・持続変更</th><td>対象の弾幕バーの「−」「＋」で強度を変更します。持続は両端のうち、現在カウントがまだ通過していない端をドラッグします。</td></tr>
+<tr><th>アクションの調整</th><td>矢印の範囲でアイコンをドラッグします。キャンセル・解除や必殺技の使用は右クリックです。</td></tr>
+<tr><th>HPとBreak</th><td>HP欄の「−」「＋」で調整します。0になると現在以降のアクションが隠れ、回復すると再表示されます。</td></tr>
+<tr><th>振り返り</th><td>「巻き戻し」で過去の状態を閲覧し、「現在に戻す」で復帰します。「表示を明るくする」をオンにしても編集はできません。</td></tr>
+<tr><th>やり直し</th><td>「ロールバック」を押して3秒以内にもう一度押すと、直前のカウントに戻ります。現在のカウントで加えた変更は失われます。</td></tr>
+</tbody></table></div></section>
+
+<section id="save">
+<h2>5. 保存と再開</h2>
+<p><strong>ブラウザを閉じる前にファイルへ保存してください。</strong> キャラクター編集画面の「保存」は、編集結果を盤面に反映する操作です。</p>
+<div class="tablewrap"><table><thead><tr><th>保存するデータ</th><th>書き出し</th><th>再開</th></tr></thead><tbody>
+<tr><td>キャラクター1人分</td><td>シートの「JSON保存」</td><td>シートの編集モードで「読込」。画像は再選択します。</td></tr>
+<tr><td>戦闘盤とその履歴</td><td>戦闘盤上部の「保存」</td><td>戦闘盤上部の「読込」。現在の盤面が置き換わります。</td></tr></tbody></table></div></section>
+
+<section id="help">
+<h2>困ったときは</h2>
+<dl><dt><strong>アイコンが表示されない</strong></dt><dd>ZIP全体を展開し、同じ階層に <code>assets</code> と <code>src</code> があることを確認します。</dd>
+<dt><strong>戦闘盤にカード名しか表示されない</strong></dt><dd>カード名の左のチェックを確認します。すでに2枚選択している場合は、先に1枚外します。</dd>
+<dt><strong>JSONを読み込めない</strong></dt><dd>プレイヤーから受け取ったファイルは各レーンの「シート読込」、戦闘の続きは画面上部の「読込」を使います。</dd></dl>
+<div class="toc"><a href="character.html">キャラクター作成ルール</a><a href="spellcard.html">スペルカードルール</a><a href="combat.html">戦闘ルール</a></div></section>
+<p class="toc"><a href="#top">ページの先頭へ</a><a href="index.html">ルールブックの目次へ</a></p></main></div><footer>千幻抄第二版（千幻抄2.0） ／ プレイ支援ツール ／ <a href="license.html">二次使用条件</a></footer></body></html>
